@@ -1,0 +1,261 @@
+{
+  "nodes": [
+    {
+      "id": "elon musk",
+      "label": "Elon Musk",
+      "type": "PER",
+      "occurrences": 1
+    },
+    {
+      "id": "tesla",
+      "label": "Tesla",
+      "type": "ORG",
+      "occurrences": 2
+    },
+    {
+      "id": "spacex",
+      "label": "SpaceX",
+      "type": "ORG",
+      "occurrences": 2
+    },
+    {
+      "id": "south africa",
+      "label": "South Africa",
+      "type": "LOC",
+      "occurrences": 1
+    },
+    {
+      "id": "canada",
+      "label": "Canada",
+      "type": "LOC",
+      "occurrences": 1
+    },
+    {
+      "id": "united states",
+      "label": "United States",
+      "type": "LOC",
+      "occurrences": 1
+    },
+    {
+      "id": "musk",
+      "label": "Musk",
+      "type": "PER",
+      "occurrences": 1
+    },
+    {
+      "id": "the boring company",
+      "label": "The Boring Company",
+      "type": "ORG",
+      "occurrences": 1
+    },
+    {
+      "id": "california",
+      "label": "California",
+      "type": "LOC",
+      "occurrences": 4
+    },
+    {
+      "id": "steve jobs",
+      "label": "Steve Jobs",
+      "type": "PER",
+      "occurrences": 2
+    },
+    {
+      "id": "apple computer company",
+      "label": "Apple Computer Company",
+      "type": "ORG",
+      "occurrences": 1
+    },
+    {
+      "id": "los altos",
+      "label": "Los Altos",
+      "type": "LOC",
+      "occurrences": 1
+    },
+    {
+      "id": "apple",
+      "label": "Apple",
+      "type": "ORG",
+      "occurrences": 3
+    },
+    {
+      "id": "tim cook",
+      "label": "Tim Cook",
+      "type": "PER",
+      "occurrences": 1
+    },
+    {
+      "id": "cupertino",
+      "label": "Cupertino",
+      "type": "LOC",
+      "occurrences": 1
+    },
+    {
+      "id": "jobs",
+      "label": "Jobs",
+      "type": "PER",
+      "occurrences": 1
+    },
+    {
+      "id": "silicon valley",
+      "label": "Silicon Valley",
+      "type": "LOC",
+      "occurrences": 1
+    },
+    {
+      "id": "pixar",
+      "label": "Pixar",
+      "type": "ORG",
+      "occurrences": 1
+    },
+    {
+      "id": "disney",
+      "label": "Disney",
+      "type": "ORG",
+      "occurrences": 1
+    },
+    {
+      "id": "bill gates",
+      "label": "Bill Gates",
+      "type": "PER",
+      "occurrences": 1
+    },
+    {
+      "id": "microsoft",
+      "label": "Microsoft",
+      "type": "ORG",
+      "occurrences": 3
+    },
+    {
+      "id": "albuquerque",
+      "label": "Albuquerque",
+      "type": "LOC",
+      "occurrences": 1
+    },
+    {
+      "id": "new mexico",
+      "label": "New Mexico",
+      "type": "LOC",
+      "occurrences": 1
+    },
+    {
+      "id": "paul allen",
+      "label": "Paul Allen",
+      "type": "PER",
+      "occurrences": 1
+    },
+    {
+      "id": "gates",
+      "label": "Gates",
+      "type": "PER",
+      "occurrences": 2
+    },
+    {
+      "id": "redmond",
+      "label": "Redmond",
+      "type": "LOC",
+      "occurrences": 1
+    },
+    {
+      "id": "washington",
+      "label": "Washington",
+      "type": "LOC",
+      "occurrences": 1
+    },
+    {
+      "id": "bill & melinda gates foundation",
+      "label": "Bill & Melinda Gates Foundation",
+      "type": "ORG",
+      "occurrences": 1
+    }
+  ],
+  "edges": [
+    {
+      "source": "elon musk",
+      "target": "spacex",
+      "relation": "FOUNDED",
+      "weight": 1,
+      "confidence": 0.5638203620910645
+    },
+    {
+      "source": "tesla",
+      "target": "california",
+      "relation": "LOCATED_IN",
+      "weight": 1,
+      "confidence": 0.8
+    },
+    {
+      "source": "musk",
+      "target": "tesla",
+      "relation": "CEO_OF",
+      "weight": 1,
+      "confidence": 0.8
+    },
+    {
+      "source": "steve jobs",
+      "target": "apple computer company",
+      "relation": "FOUNDED",
+      "weight": 1,
+      "confidence": 0.5833600163459778
+    },
+    {
+      "source": "steve jobs",
+      "target": "california",
+      "relation": "FOUNDED",
+      "weight": 1,
+      "confidence": 0.5302016735076904
+    },
+    {
+      "source": "cupertino",
+      "target": "california",
+      "relation": "LOCATED_IN",
+      "weight": 1,
+      "confidence": 0.536194920539856
+    },
+    {
+      "source": "jobs",
+      "target": "apple",
+      "relation": "FOUNDER_OF",
+      "weight": 1,
+      "confidence": 0.8
+    },
+    {
+      "source": "silicon valley",
+      "target": "steve jobs",
+      "relation": "KNOWN_FOR",
+      "weight": 1,
+      "confidence": 0.5152679681777954
+    },
+    {
+      "source": "bill gates",
+      "target": "microsoft",
+      "relation": "FOUNDED",
+      "weight": 1,
+      "confidence": 0.5906267762184143
+    },
+    {
+      "source": "microsoft",
+      "target": "albuquerque",
+      "relation": "LOCATED_IN",
+      "weight": 1,
+      "confidence": 0.8
+    },
+    {
+      "source": "gates",
+      "target": "microsoft",
+      "relation": "FOUNDER_OF",
+      "weight": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "num_nodes": 28,
+    "num_edges": 11,
+    "density": 0.01455026455026455,
+    "avg_clustering": 0.0,
+    "most_central_entity": "california",
+    "most_central_score": 0.1111111111111111,
+    "most_influential_entity": "steve jobs",
+    "most_influential_score": 0.002849002849002849
+  }
+}
